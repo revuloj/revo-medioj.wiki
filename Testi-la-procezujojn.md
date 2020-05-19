@@ -1,4 +1,4 @@
-Oni povas uzi la testo-mediojn por testi la funkicadon de la procezujoj (angle: `docker container`). Sed necesas iom da preparado:
+Oni povas uzi la testo-mediojn por testi la funkicadon de la procezujoj (angle: `docker container`). Sed necesas iom da preparado. Listigante la sekvajn instrukciojn, ni supozas, ke principe vi jam scias kiel uzi `docker` kaj `bash` aŭ kompareblan komandilon.
 
 1. La kunfunkciado de la procezujoj estas realigita uzante svarmon (`docker swarm`). Do krom instali la rulmedion `docker` vi aldone bezonas [prepari `docker swarm`](https://docs.docker.com/engine/swarm/swarm-tutorial/create-swarm/)
 
