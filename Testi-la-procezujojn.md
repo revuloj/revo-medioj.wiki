@@ -8,7 +8,7 @@ Oni povas uzi la testo-mediojn por testi la funkicadon de la procezujoj (angle: 
 
 4. Vi povas aŭ mem lanĉi la tutan test-aranĝon ekz. per `docker stack deploy -c docker-compose.yml formikotesto` aŭ uzi la skripton `deploy.sh`, kiu iomete helpas certigi, ke ĉio estas en ordo. Eble vi devas unue forigi antaŭan instancon per `docker stack rm formikotesto`.
 
-5. La testoj mem estas realigitaj en ŝel-testumo [Bats](https://github.com/sstephenson/bats) (baŝa aŭtomatigita test-sitemo), kio principe estas ŝel-komandoj ruliĝante en taŭga aranĝo por fari la testojn kaj montri la rezultojn unu post la alia. Se vi jam instalis `bats` vi povas rekte lanĉi la test-skripton, ekz-e tiel: `./formiko-testoj.bats`.
+5. La testoj mem estas realigitaj en ŝel-testumo [Bats](https://github.com/sstephenson/bats) (baŝa aŭtomatigita test-sistemo), kio principe estas ŝel-komandoj ruliĝante en taŭga aranĝo por fari la testojn kaj montri la rezultojn unu post la alia. Se vi jam instalis `bats` vi povas rekte lanĉi la test-skripton, ekz-e tiel: `./formiko-testoj.bats`.
 
 6. Se testo malsukcesas, vi ricevas protokolajn eligojn en ruĝa skribo por helpi al vi kompreni la problemon. En la komenco ofte estas skribita, kiu kondiĉo ne validis.
 
