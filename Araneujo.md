@@ -2,6 +2,8 @@ La medio Araneujo kombinas plurajn procezujojn: voko-araneo, voko-abelo, voko-ab
 
 Post kreado de la sekretoj (vd. diversajn skriptojn `araneujo/voko-*-sekretoj*`) kaj la komunikreto (`bin/create_nw.sh`), vi povas lanĉi ĝin per `docker stack deploy -c araneujo/docker-compose.yml araneujo` aŭ pli komforte per la skripto `araneujo/araneujo-deploy.sh`, kiu antaŭe kontrolas, ĉu bazaj kondiĉoj estas plenumitaj.  
 
+## La datumbazo voko-abelo
+
 La datumbazo (mysql) estas en la procezujo voko-abelo. Vi povas inspekti kaj pridemandi ĝin per Abelisto, simpla retinterfaco por db-administrado. Por konekti al la datumbazo, kontrolu la eksportitan retpordon en la dosiero `docker-compose.yml` kaj lanĉu ĝin en la retumilo ekz. je http://0.0.0.0:8089/
 
 Por konekti vi bezonas la sekvajn parametrojn:
